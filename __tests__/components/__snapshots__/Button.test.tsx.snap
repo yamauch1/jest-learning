@@ -1,0 +1,88 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Button スナップショット loading状態のスナップショット 1`] = `
+<div>
+  <button
+    aria-disabled="true"
+    class="rounded font-medium transition-colors focus:outline-none focus:ring-2 bg-blue-500 text-white hover:bg-blue-600 focus:ring-blue-300 px-4 py-2 text-base opacity-50 cursor-not-allowed "
+    data-testid="button"
+    disabled=""
+  >
+    <span
+      class="inline-block animate-spin mr-2"
+      data-testid="loading-spinner"
+    >
+      ⟳
+    </span>
+    <span
+      data-testid="button-text"
+    >
+      読み込み中
+    </span>
+  </button>
+</div>
+`;
+
+exports[`Button スナップショット デフォルト状態のスナップショット 1`] = `
+<div>
+  <button
+    aria-disabled="false"
+    class="rounded font-medium transition-colors focus:outline-none focus:ring-2 bg-blue-500 text-white hover:bg-blue-600 focus:ring-blue-300 px-4 py-2 text-base cursor-pointer "
+    data-testid="button"
+  >
+    <span
+      data-testid="button-text"
+    >
+      ボタン
+    </span>
+  </button>
+</div>
+`;
+
+exports[`Button スナップショット 各variantのスナップショット: danger variant 1`] = `
+<div>
+  <button
+    aria-disabled="false"
+    class="rounded font-medium transition-colors focus:outline-none focus:ring-2 bg-red-500 text-white hover:bg-red-600 focus:ring-red-300 px-4 py-2 text-base cursor-pointer "
+    data-testid="button"
+  >
+    <span
+      data-testid="button-text"
+    >
+      Danger
+    </span>
+  </button>
+</div>
+`;
+
+exports[`Button スナップショット 各variantのスナップショット: primary variant 1`] = `
+<div>
+  <button
+    aria-disabled="false"
+    class="rounded font-medium transition-colors focus:outline-none focus:ring-2 bg-blue-500 text-white hover:bg-blue-600 focus:ring-blue-300 px-4 py-2 text-base cursor-pointer "
+    data-testid="button"
+  >
+    <span
+      data-testid="button-text"
+    >
+      Primary
+    </span>
+  </button>
+</div>
+`;
+
+exports[`Button スナップショット 各variantのスナップショット: secondary variant 1`] = `
+<div>
+  <button
+    aria-disabled="false"
+    class="rounded font-medium transition-colors focus:outline-none focus:ring-2 bg-gray-200 text-gray-800 hover:bg-gray-300 focus:ring-gray-300 px-4 py-2 text-base cursor-pointer "
+    data-testid="button"
+  >
+    <span
+      data-testid="button-text"
+    >
+      Secondary
+    </span>
+  </button>
+</div>
+`;
